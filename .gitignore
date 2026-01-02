@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model cache (HuggingFace)
+.cache/
+models/
+*.bin
+*.safetensors
+
+# Data files (if large)
+*.pkl
+*.h5
+*.hdf5
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.mp4
+MATS*.pdf
+Plan.md
+explore_sycophancy.py
+validate_patching.py
+patch_sycophancy.py
+final_experiments.py
+surgical_patching.py
+DRAFT_APPLICATION.md
+
